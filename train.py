@@ -52,7 +52,7 @@ def save_config():
 ###################################
 print "Loading Keras..."
 import os, math
-os.environ['THEANORC'] = "./gpu.theanorc"
+os.environ['THEANORC'] = "./config/gpu.theanorc"
 os.environ['KERAS_BACKEND'] = "theano"
 import theano
 print "Theano Version: " + theano.__version__

@@ -153,7 +153,7 @@ def audio_callback(in_data, frame_count, time_info, status):
 #Keras
 print "Loading Keras..."
 import os
-os.environ['THEANORC'] = "./" + device + ".theanorc"
+os.environ['THEANORC'] = "./config/" + device + ".theanorc"
 os.environ['KERAS_BACKEND'] = "theano"
 import theano
 print "Theano Version: " + theano.__version__
